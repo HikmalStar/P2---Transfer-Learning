@@ -1,4 +1,6 @@
-# P2---Transfer-Learning
+# P2---Transfer-Learning\
+Nama   : Mohamad Abdul Hikmal
+NIM    : 4222401032
 ## Struktur Proyek
 ```text
 fire-detection-resnet18/
