@@ -13,6 +13,5 @@ fire-detection-resnet18/
 ├── models/
 │   └── README.md
 ├── requirements.txt
-├── .gitignore
 └── README.md
 ```
