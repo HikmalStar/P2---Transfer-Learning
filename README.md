@@ -2,6 +2,10 @@
 ## Struktur Proyek
 ```text
 fire-detection-resnet18/
+├── data/
+│  └── fire_dataset/
+│      ├── fire_images/
+│      └── non_fire_images/
 ├── notebooks/
 │   └── fire_detection_resnet18.ipynb
 ├── results/
