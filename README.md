@@ -14,8 +14,6 @@ fire-detection-resnet18/
 │   ├── training_history.txt
 │   ├── confusion_matrix.png
 │   └── classification_report.png
-├── models/
-│   └── README.md
 ├── requirements.txt
 └── README.md
 ```
