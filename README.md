@@ -17,3 +17,4 @@ fire-detection-resnet18/
 ├── requirements.txt
 └── README.md
 ```
+Project untuk menganalisa dan menandai titik api untuk di berikan ke pada project agar memberi komunikasi pada sekitar 
