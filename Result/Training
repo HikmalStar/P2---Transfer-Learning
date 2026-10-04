@@ -1,0 +1,12 @@
+Hasil Training
+
+Epoch [1/10] | Train Loss: 0.4284 | Train Acc: 0.8011 | Val Loss: 0.2321 | Val Acc: 0.9195
+Epoch [2/10] | Train Loss: 0.2354 | Train Acc: 0.9156 | Val Loss: 0.1538 | Val Acc: 0.9463
+Epoch [3/10] | Train Loss: 0.1617 | Train Acc: 0.9514 | Val Loss: 0.1249 | Val Acc: 0.9664
+Epoch [4/10] | Train Loss: 0.1571 | Train Acc: 0.9442 | Val Loss: 0.1085 | Val Acc: 0.9664
+Epoch [5/10] | Train Loss: 0.1325 | Train Acc: 0.9614 | Val Loss: 0.0970 | Val Acc: 0.9664
+Epoch [6/10] | Train Loss: 0.1062 | Train Acc: 0.9685 | Val Loss: 0.1011 | Val Acc: 0.9664
+Epoch [7/10] | Train Loss: 0.1192 | Train Acc: 0.9642 | Val Loss: 0.0869 | Val Acc: 0.9664
+Epoch [8/10] | Train Loss: 0.1147 | Train Acc: 0.9585 | Val Loss: 0.0847 | Val Acc: 0.9664
+Epoch [9/10] | Train Loss: 0.1142 | Train Acc: 0.9614 | Val Loss: 0.0976 | Val Acc: 0.9664
+Epoch [10/10] | Train Loss: 0.1020 | Train Acc: 0.9599 | Val Loss: 0.0846 | Val Acc: 0.9732
