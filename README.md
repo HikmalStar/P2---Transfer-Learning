@@ -11,9 +11,9 @@ fire-detection-resnet18/
 ├── notebooks/
 │   └── fire_detection_resnet18.ipynb
 ├── results/
-│   ├── training_history.png
+│   ├── training_history.txt
 │   ├── confusion_matrix.png
-│   └── classification_report.txt
+│   └── classification_report.png
 ├── models/
 │   └── README.md
 ├── requirements.txt
